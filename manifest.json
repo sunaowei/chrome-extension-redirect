@@ -1,0 +1,33 @@
+{
+  "manifest_version": 2,
+  "name": "Proxy Redirect",
+  "version": "1.2.0",
+  "description": "Redirect requests from specified IP addresses to configurable proxy servers",
+  "permissions": [
+    "proxy",
+    "storage",
+    "<all_urls>"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "proxy-redirect@extension",
+      "strict_min_version": "91.0"
+    }
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "scripts": ["background.js"]
+  }
+}
